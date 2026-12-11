@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kazi Abdun Nur Tusher | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h2 class="logo">Tusher</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn">Dark mode</button>
+    </nav>
+  </header>
+
+  <section class="home">
+    <h1>Hi, I am Kazi Abdun Nur Tusher</h1>
+    <p>CSE student at BAIUST</p>
+    <a href="#projects" class="btn">See my work</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a student of Computer Science and Engineering at Bangladesh Army
+       International University of Science and Technology (BAIUST). I am in
+       Level 3 Term 2. I am learning web development.</p>
+  </section>
+
+  <section id="skills" class="gray">
+    <h2>My Skills</h2>
+    <ul>
+      <li>HTML</li>
+      <li>CSS</li>
+      <li>JavaScript (beginner)</li>
+      <li>C Programming</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="boxes">
+      <div class="box">
+        <h3>Portfolio Website</h3>
+        <p>My first website, made with HTML, CSS and JavaScript.</p>
+      </div>
+      <div class="box">
+        <h3>C Program</h3>
+        <p>A small program to store and search student records.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="gray">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your name">
+      <input type="email" id="email" placeholder="Your email">
+      <textarea id="message" placeholder="Your message"></textarea>
+      <button type="submit" class="btn">Send</button>
+      <p id="result"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>Kazi Abdun Nur Tusher | BAIUST | <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
